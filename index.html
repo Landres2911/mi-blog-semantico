@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Blog Personal</title>
+</head>
+<body>
+    <header>
+        <h1>Mi Blog Personal</h1>
+        <p>Compartiendo conocimiento sobre desarrollo web</p>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#articulos">Artículos</a>
+            <a href="#contacto">Contacto</a>
+            <a href="#sobre-mi">Sobre mí</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="articulos">
+            <h2>Artículos Recientes</h2>
+            <article>
+                <h2>¿Qué es HTML Semántico?</h2>
+                <p>Publicado: <strong>4 marzo 2026</strong></p>
+                <p>HTML semántico utiliza etiquetas que describen
+                el significado del contenido...</p>
+                <img src="https://picsum.photos/600/300"
+                     alt="Ejemplo HTML semántico">
+            </article>
+            <article>
+                <h2>Introducción a Formularios HTML</h2>
+                <p>Publicado: <strong>3 marzo 2026</strong></p>
+                <p>Los formularios son la forma principal de
+                recopilar datos del usuario en la web...</p>
+            </article>
+        </section>
+
+        <section id="contacto">
+            <h2>Contáctame</h2>
+            <form action="/contacto" method="POST">
+                <label for="nombre">Nombre:</label>
+<input type="text" id="nombre" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+                <label for="asunto">Asunto:</label>
+                <select id="asunto">
+                    <option value="">Selecciona...</option>
+                    <option value="consulta">Consulta</option>
+                </select>
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" rows="5"
+                          required minlength="10"></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <aside>
+        <h2 id="sobre-mi">Sobre el Autor</h2>
+        <p>Soy estudiante de INACAP...</p>
+        <h3>Categorías</h3>
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+        </ul>
+    </aside>
+    <footer>
+    <p>Creado por <strong>[Tu Nombre]</strong> - INACAP 2026</p>
+    <p>Sígueme en redes:</p>
+    <ul>
+        <li><a href="https://github.com" target="_blank">GitHub</a></li>
+        <li><a href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+        <li><a href="https://twitter.com" target="_blank">Twitter</a></li>
+    </ul>
+    <hr>
+    <p><small>© 2026 Mi Blog Personal. Todos los derechos reservados.</small></p>
+</footer>
+
+
+    <footer>
+        <p>© 2026 Mi Blog Personal</p>
+    </footer>
+</body>
+</html>
+
